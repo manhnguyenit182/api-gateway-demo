@@ -1,0 +1,19 @@
+{
+  "name": "mcrs-example",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "libs/*"
+  ],
+  "scripts": {
+    "start:user-api": "npm run start --workspace=apps/user-api",
+    "dev:user-api": "npm run dev --workspace=apps/user-api",
+    "watch:user-api": "npm run watch --workspace=apps/user-api",
+    "start:chat-api": "npm run start --workspace=apps/chat-api",
+    "dev:chat-api": "npm run dev --workspace=apps/chat-api",
+    "watch:chat-api": "npm run watch --workspace=apps/chat-api",
+    "start:ui": "npm run start --workspace=apps/ui",
+    "dev:ui": "npm run dev --workspace=apps/ui",
+    "watch:ui": "npm run watch --workspace=apps/ui"
+  }
+}

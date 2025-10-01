@@ -1,0 +1,17 @@
+{
+  "name": "ui",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.jsx",
+  "scripts": {
+    "start": "PORT=4000 react-scripts start",
+    "dev": "PORT=4000 react-scripts start",
+    "watch": "PORT=4000 react-scripts start",
+    "build": "react-scripts build"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "^5.0.1"
+  }
+}
